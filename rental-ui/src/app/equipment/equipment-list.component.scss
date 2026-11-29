@@ -1,0 +1,52 @@
+.page-heading {
+  align-items: center;
+}
+
+.subtitle {
+  color: #64748b;
+  margin: 0.4rem 0 0;
+}
+
+.table-card {
+  overflow-x: auto;
+}
+
+table {
+  min-width: 46rem;
+  width: 100%;
+}
+
+.actions {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.empty-state {
+  align-items: center;
+  color: #64748b;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.empty-state p {
+  margin: 0;
+}
+
+.error-card {
+  background: #fff1f2;
+  color: #9f1239;
+  margin-bottom: 1rem;
+}
+
+.visually-hidden {
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}

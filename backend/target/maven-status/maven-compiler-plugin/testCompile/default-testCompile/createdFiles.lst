@@ -1,0 +1,5 @@
+com\example\rental\service\LocationServiceTest.class
+com\example\rental\service\BookingServiceTest.class
+com\example\rental\exception\GlobalExceptionHandlerTest.class
+com\example\rental\exception\GlobalExceptionHandlerTest$ValidationTarget.class
+com\example\rental\service\EquipmentServiceTest.class

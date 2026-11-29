@@ -1,0 +1,44 @@
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+.site-header {
+  align-items: center;
+  background: #172554;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem max(1.5rem, calc((100vw - 72rem) / 2));
+}
+
+.brand {
+  color: inherit;
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  border-radius: 0.3rem;
+  color: #dbeafe;
+  padding: 0.4rem 0.6rem;
+  text-decoration: none;
+}
+
+nav a.active,
+nav a:hover {
+  background: #1e3a8a;
+  color: #fff;
+}
+
+.page {
+  margin: 0 auto;
+  max-width: 72rem;
+  padding: 2rem 1.5rem;
+}

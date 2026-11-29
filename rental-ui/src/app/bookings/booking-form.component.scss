@@ -1,0 +1,73 @@
+.subtitle {
+  color: #64748b;
+  margin: 0.4rem 0 0;
+}
+
+.form-card {
+  max-width: 56rem;
+}
+
+.form-grid {
+  display: grid;
+  gap: 0.5rem 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding-top: 1rem;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.location-status {
+  align-items: center;
+  color: #475569;
+  display: flex;
+  gap: 0.35rem;
+  min-height: 1.5rem;
+}
+
+.location-status mat-icon {
+  font-size: 1.1rem;
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
+.lookup-error,
+.estimate-error {
+  color: #9f1239;
+}
+
+.estimate-card {
+  background: #f8fafc;
+}
+
+.estimate-card mat-card-content {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.estimate-card strong {
+  font-size: 1.3rem;
+}
+
+mat-card-actions {
+  gap: 0.5rem;
+  padding-top: 1rem;
+}
+
+@media (max-width: 680px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: auto;
+  }
+
+  .estimate-card mat-card-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

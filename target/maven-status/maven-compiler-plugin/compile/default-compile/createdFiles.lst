@@ -1,0 +1,4 @@
+com\example\rental\exception\EquipmentInUseException.class
+com\example\rental\exception\ResourceNotFoundException.class
+com\example\rental\config\RestTemplateConfig.class
+com\example\rental\controller\EquipmentController.class
